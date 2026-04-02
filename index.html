@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEFOR STORE | Альтернативная одежда и аксессуары</title>
+  <meta name="description" content="Онлайн-магазин альтернативной моды. Готика, панк, метал - найди свой стиль.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <a href="#" class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5"/>
+          <line x1="12" y1="2" x2="12" y2="22"/>
+          <line x1="2" y1="8.5" x2="22" y2="8.5"/>
+        </svg>
+        <span>NEFOR STORE</span>
+      </a>
+      
+      <nav class="nav">
+        <a href="#products" class="nav-link">Товары</a>
+        <a href="#designers" class="nav-link">Дизайнеры</a>
+        <a href="#delivery" class="nav-link">Доставка</a>
+        <a href="#reviews" class="nav-link">Отзывы</a>
+      </nav>
+      
+      <button class="cart-button" id="cartButton">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="9" cy="21" r="1"/>
+          <circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="#products" class="mobile-nav-link">Товары</a>
+      <a href="#designers" class="mobile-nav-link">Дизайнеры</a>
+      <a href="#delivery" class="mobile-nav-link">Доставка</a>
+      <a href="#reviews" class="mobile-nav-link">Отзывы</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-tag">АЛЬТЕРНАТИВНАЯ МОДА</span>
+      <h1 class="hero-title">БУДЬ СОБОЙ</h1>
+      <p class="hero-subtitle">Одежда и аксессуары для тех, кто не боится выделяться. Готика, панк, метал — найди свой стиль в нашем магазине.</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-primary">Смотреть товары</a>
+        <a href="#about" class="btn btn-secondary">О магазине</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Листай вниз</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M19 12l-7 7-7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Promo Banner -->
+  <section class="promo-banner" id="promo">
+    <div class="container">
+      <div class="promo-content">
+        <div class="promo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <div class="promo-text">
+          <span class="promo-label">АКЦИЯ</span>
+          <h3>Скидка 15% на первый заказ по промокоду NEFOR15</h3>
+          <p>Бесплатная доставка при заказе от 5000 рублей</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <h2 class="section-title">ПОЧЕМУ МЫ</h2>
+      <p class="section-subtitle">Мы знаем, что нужно настоящим нефорам</p>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>100% Оригинал</h3>
+          <p>Только авторские вещи от независимых дизайнеров. Никаких подделок и масс-маркета</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3>Лимитированные тиражи</h3>
+          <p>Каждая вещь выпускается ограниченным тиражом — ты точно не встретишь себя на улице</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="1" y="3" width="15" height="13"/>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+              <circle cx="5.5" cy="18.5" r="2.5"/>
+              <circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </div>
+          <h3>Быстрая доставка</h3>
+          <p>Отправляем по всей России через СДЭК, Почту России и Яндекс Маркет</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="23 4 23 10 17 10"/>
+              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+            </svg>
+          </div>
+          <h3>Легкий возврат</h3>
+          <p>Возврат или обмен в течение 14 дней без лишних вопросов</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <div class="container">
+      <h2 class="section-title">НОВИНКИ</h2>
+      <p class="section-subtitle">Свежие поступления от наших дизайнеров</p>
+      
+      <div class="products-grid" id="productsGrid">
+        <!-- Products will be inserted by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Designers Section -->
+  <section class="designers" id="designers">
+    <div class="container">
+      <h2 class="section-title">НАШИ ДИЗАЙНЕРЫ</h2>
+      <p class="section-subtitle">Творцы, которые создают уникальные вещи для нефоров</p>
+      
+      <div class="designers-grid">
+        <div class="designer-card">
+          <div class="designer-avatar">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face" alt="Артём Рыков">
+          </div>
+          <div class="designer-info">
+            <h3>Артём Рыков</h3>
+            <span class="designer-brand">BESTIA</span>
+            <p>Основатель бренда BESTIA. Создаёт куртки-бомберы с авторскими принтами в стиле аниме и японского минимализма. Каждая коллекция — отражение субкультуры редан.</p>
+            <div class="designer-stats">
+              <span>12 коллекций</span>
+              <span>50+ товаров</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="designer-card">
+          <div class="designer-avatar">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop&crop=face" alt="Мария Тень">
+          </div>
+          <div class="designer-info">
+            <h3>Мария Тень</h3>
+            <span class="designer-brand">DARK SPIDER</span>
+            <p>Дизайнер готической одежды с 8-летним опытом. Специализируется на худи и свитшотах с мрачной эстетикой. Вдохновляется викторианской готикой и современным дрейн-стилем.</p>
+            <div class="designer-stats">
+              <span>8 коллекций</span>
+              <span>35+ товаров</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="designer-card">
+          <div class="designer-avatar">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face" alt="Денис Волков">
+          </div>
+          <div class="designer-info">
+            <h3>Денис Волков</h3>
+            <span class="designer-brand">CHAIN GANG</span>
+            <p>Мастер по работе с металлом и кожей. Создаёт брюки-карго с цепями, ремни и аксессуары. Каждая цепь изготавливается вручную в мастерской Санкт-Петербурга.</p>
+            <div class="designer-stats">
+              <span>6 коллекций</span>
+              <span>40+ товаров</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="designer-card">
+          <div class="designer-avatar">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop&crop=face" alt="Алина Ворон">
+          </div>
+          <div class="designer-info">
+            <h3>Алина Ворон</h3>
+            <span class="designer-brand">GOTHIC SILVER</span>
+            <p>Ювелир-самоучка, создающая украшения в готическом стиле. Кольца, цепочки и браслеты из чернёного серебра с черепами, крестами и оккультной символикой.</p>
+            <div class="designer-stats">
+              <span>10 коллекций</span>
+              <span>80+ товаров</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="about-tag">О НАС</span>
+          <h2 class="about-title">NEFOR STORE — ДЛЯ ТЕХ, КТО НЕ ТАКОЙ КАК ВСЕ</h2>
+          <p class="about-text">Мы создали этот магазин для тех, кто устал от серой массы и хочет выражать себя через одежду. Здесь ты найдёшь вещи, которые подчеркнут твою индивидуальность.</p>
+          <p class="about-text">Наша команда сама является частью субкультуры — мы понимаем, что тебе нужно. Готика, панк, метал, аниме-эстетика — у нас есть всё.</p>
+          
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">10K+</span>
+              <span class="stat-label">Клиентов</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">500+</span>
+              <span class="stat-label">Товаров</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">5</span>
+              <span class="stat-label">Лет работы</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="about-feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Авторские дизайны</h4>
+              <p>Сотрудничаем только с независимыми дизайнерами субкультуры</p>
+            </div>
+          </div>
+          
+          <div class="about-feature">
+            <div class="about-feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Качественные материалы</h4>
+              <p>Только прочные ткани и фурнитура, которые служат годами</p>
+            </div>
+          </div>
+          
+          <div class="about-feature">
+            <div class="about-feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Удобная посадка</h4>
+              <p>Оверсайз и обычные размеры на любую фигуру</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Delivery Section -->
+  <section class="delivery" id="delivery">
+    <div class="container">
+      <h2 class="section-title">ДОСТАВКА И ОПЛАТА</h2>
+      <p class="section-subtitle">Всё просто и прозрачно</p>
+      
+      <div class="delivery-grid">
+        <div class="delivery-card">
+          <div class="delivery-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="1" y="3" width="15" height="13"/>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+              <circle cx="5.5" cy="18.5" r="2.5"/>
+              <circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </div>
+          <h3>Способы доставки</h3>
+          <ul class="delivery-list">
+            <li>
+              <strong>СДЭК</strong>
+              <span>до пункта выдачи или курьером</span>
+            </li>
+            <li>
+              <strong>Почта России</strong>
+              <span>в любое отделение</span>
+            </li>
+            <li>
+              <strong>Яндекс Маркет</strong>
+              <span>быстрая доставка в крупных городах</span>
+            </li>
+          </ul>
+          <div class="delivery-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" y1="16" x2="12" y2="12"/>
+              <line x1="12" y1="8" x2="12.01" y2="8"/>
+            </svg>
+            <span>Доставка по всей России до 14 дней. За пределы России не отправляем.</span>
+          </div>
+        </div>
+        
+        <div class="delivery-card">
+          <div class="delivery-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+              <line x1="1" y1="10" x2="23" y2="10"/>
+            </svg>
+          </div>
+          <h3>Способы оплаты</h3>
+          <ul class="delivery-list">
+            <li>
+              <strong>Банковская карта</strong>
+              <span>Visa, MasterCard, МИР</span>
+            </li>
+            <li>
+              <strong>СБП</strong>
+              <span>Система быстрых платежей</span>
+            </li>
+            <li>
+              <strong>При получении</strong>
+              <span>наличными или картой курьеру</span>
+            </li>
+          </ul>
+          <div class="delivery-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            <span>Все платежи защищены. Данные карт не сохраняются.</span>
+          </div>
+        </div>
+        
+        <div class="delivery-card">
+          <div class="delivery-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="23 4 23 10 17 10"/>
+              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+            </svg>
+          </div>
+          <h3>Возврат и обмен</h3>
+          <ul class="delivery-list">
+            <li>
+              <strong>14 дней</strong>
+              <span>на возврат без объяснения причин</span>
+            </li>
+            <li>
+              <strong>Бесплатный обмен</strong>
+              <span>если не подошёл размер</span>
+            </li>
+            <li>
+              <strong>Быстрый возврат денег</strong>
+              <span>в течение 3 рабочих дней</span>
+            </li>
+          </ul>
+          <div class="delivery-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            <span>Товар должен сохранить товарный вид и бирки.</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="delivery-prices">
+        <h4>Стоимость доставки</h4>
+        <div class="price-table">
+          <div class="price-row">
+            <span>Заказ от 5000 руб.</span>
+            <span class="price-free">БЕСПЛАТНО</span>
+          </div>
+          <div class="price-row">
+            <span>Заказ до 5000 руб.</span>
+            <span>от 290 руб.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="reviews">
+    <div class="container">
+      <h2 class="section-title">ОТЗЫВЫ</h2>
+      <p class="section-subtitle">Что говорят наши клиенты</p>
+      
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"Куртка Bestia просто огонь! Качество на высоте, материал плотный, не промокает. Редан на спине выглядит круто. Заказывал размер L — сел идеально оверсайз."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">Д</div>
+            <div>
+              <span class="testimonial-name">Дмитрий К.</span>
+              <span class="testimonial-date">2 недели назад</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"Долго искала нормальный магазин с нефор одеждой. Тут нашла всё, что хотела! Цепочки, кольца, худи — всё отличного качества. Доставка быстрая, упаковка красивая."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">А</div>
+            <div>
+              <span class="testimonial-name">Анастасия М.</span>
+              <span class="testimonial-date">1 месяц назад</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"Беру уже третий раз. Нравится, что тираж ограниченный — не встречу кого-то в такой же вещи. Поддержка отвечает быстро, помогли подобрать размер. Рекомендую!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">И</div>
+            <div>
+              <span class="testimonial-name">Игорь В.</span>
+              <span class="testimonial-date">3 недели назад</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <h2 class="newsletter-title">БУДЬ В КУРСЕ</h2>
+        <p class="newsletter-text">Подпишись на рассылку и получи скидку 10% на первый заказ. Узнавай о новинках и акциях первым!</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Твой email" required>
+          <button type="submit" class="btn btn-primary">Подписаться</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5"/>
+              <line x1="12" y1="2" x2="12" y2="22"/>
+              <line x1="2" y1="8.5" x2="22" y2="8.5"/>
+            </svg>
+            <span>NEFOR STORE</span>
+          </a>
+          <p>Альтернативная мода для тех, кто не боится выделяться. Готика, панк, метал — найди свой стиль.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="VK">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.07 2H8.93C3.33 2 2 3.33 2 8.93v6.14C2 20.67 3.33 22 8.93 22h6.14c5.6 0 6.93-1.33 6.93-6.93V8.93C22 3.33 20.67 2 15.07 2m3.08 14.27h-1.46c-.55 0-.72-.44-1.7-1.43-1.02-1-1.46-1.14-1.72-1.14-.36 0-.46.1-.46.6v1.31c0 .43-.14.69-1.26.69-1.86 0-3.93-1.13-5.38-3.23C4.58 10.16 4 8.16 4 7.7c0-.26.1-.5.6-.5h1.46c.45 0 .62.2.79.67.87 2.52 2.33 4.74 2.93 4.74.23 0 .33-.1.33-.67V9.53c-.07-1.16-.68-1.26-.68-1.67 0-.2.17-.4.44-.4h2.3c.38 0 .51.2.51.64v2.95c0 .38.17.51.28.51.23 0 .42-.13.84-.55 1.3-1.46 2.23-3.7 2.23-3.7.12-.26.33-.5.78-.5h1.46c.44 0 .54.23.44.55-.19.85-2.01 3.44-2.01 3.44-.16.26-.22.38 0 .67.16.21.68.67 1.03 1.07.64.74 1.13 1.36 1.26 1.79.14.43-.08.65-.51.65"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="#products">Товары</a></li>
+            <li><a href="#designers">Дизайнеры</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Информация</h4>
+          <ul>
+            <li><a href="#delivery">Доставка и оплата</a></li>
+            <li><a href="#delivery">Возврат и обмен</a></li>
+            <li><a href="#promo">Акции</a></li>
+            <li><a href="#">Политика конфиденциальности</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contacts">
+          <h4>Контакты</h4>
+          <ul>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>info@neforstore.ru</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+7 (999) 123-45-67</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Пн-Вс: 10:00 - 22:00</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 NEFOR STORE. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Modal -->
+  <div class="modal" id="productModal">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      
+      <button class="modal-back" id="modalBack">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+        <span>обратно к товарам</span>
+      </button>
+      
+      <div class="modal-body">
+        <div class="modal-gallery">
+          <div class="modal-main-image">
+            <img id="modalMainImage" src="" alt="">
+            <button class="gallery-nav gallery-prev" id="galleryPrev">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <button class="gallery-nav gallery-next" id="galleryNext">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 6 15 12 9 18"/>
+              </svg>
+            </button>
+          </div>
+          <div class="modal-thumbnails" id="modalThumbnails"></div>
+        </div>
+        
+        <div class="modal-info">
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <span class="modal-sku" id="modalSku"></span>
+          <div class="modal-meta" id="modalMeta"></div>
+          <span class="modal-price" id="modalPrice"></span>
+          
+          <div class="modal-size">
+            <label>Размер</label>
+            <select id="modalSizeSelect">
+              <option value="XS/42/150см">XS/42/150см</option>
+              <option value="S/44/155см">S/44/155см</option>
+              <option value="M/46/160см" selected>M/46/160см</option>
+              <option value="L/48/165см">L/48/165см</option>
+              <option value="XL/50/170см">XL/50/170см</option>
+            </select>
+          </div>
+          
+          <button class="btn-add-cart" id="modalAddToCart">добавить в корзину</button>
+          
+          <p class="modal-description" id="modalDescription"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Ваш заказ</h3>
+      <button class="cart-close" id="cartClose">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    
+    <div class="cart-items" id="cartItems"></div>
+    
+    <div class="cart-empty" id="cartEmpty">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="9" cy="21" r="1"/>
+        <circle cx="20" cy="21" r="1"/>
+        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+      </svg>
+      <p>Корзина пуста</p>
+    </div>
+    
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-total">
+        <span>Сумма:</span>
+        <span id="cartTotal">0 р.</span>
+      </div>
+      <button class="btn-checkout">Оформить заказ</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
